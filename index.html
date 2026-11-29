@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Department of Computer Science and Engineering | KIET, Deemed to be University</title>
+  <meta name="description" content="Department of Computer Science and Engineering, KIET, Deemed to be University: faculty, courses, laboratories, notices and contact details.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><strong>KIET</strong><span>Deemed to be University</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#courses">Courses</a>
+      <a href="#labs">Laboratories</a>
+      <a href="#notices">Notices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img src="images/kiet-campus.png" alt="The KIET building with its fountain and landscaped garden in the foreground">
+      <div class="hero-panel">
+        <p>KIET, Deemed to be University</p>
+        <h1>Department of Computer Science and Engineering</h1>
+        <a class="btn" href="#notices">Latest notices</a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap">
+      <h2>About the department</h2>
+      <p>The Department of Computer Science and Engineering at KIET, Deemed to be University, teaches students to design, build and test software and computing systems. Classroom theory is paired with laboratory work, projects and industry exposure.</p>
+      <p>Replace this paragraph with the department's founding year, intake, accreditation and mission.</p>
+      <dl class="facts">
+        <div><dt>Programmes</dt><dd>B.Tech, M.Tech</dd></div>
+        <div><dt>Faculty</dt><dd>00</dd></div>
+        <div><dt>Laboratories</dt><dd>06</dd></div>
+        <div><dt>Established</dt><dd>YYYY</dd></div>
+      </dl>
+    </section>
+
+    <section id="faculty" class="wrap">
+      <h2>Faculty</h2>
+      <label class="search" for="faculty-search">Search faculty by name or specialization</label>
+      <input id="faculty-search" type="search" placeholder="For example: machine learning">
+      <ul id="faculty-list" class="faculty"></ul>
+      <p id="faculty-empty" hidden>No faculty match your search. Try a different word.</p>
+    </section>
+
+    <section id="courses" class="wrap">
+      <h2>Courses</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Sample B.Tech course list. Replace with your curriculum.</caption>
+          <thead><tr><th scope="col">Code</th><th scope="col">Course</th><th scope="col">Semester</th><th scope="col">Credits</th></tr></thead>
+          <tbody>
+            <tr><td>CS101</td><td>Programming in C</td><td>1</td><td>4</td></tr>
+            <tr><td>CS201</td><td>Data Structures</td><td>3</td><td>4</td></tr>
+            <tr><td>CS301</td><td>Database Management Systems</td><td>5</td><td>4</td></tr>
+            <tr><td>CS302</td><td>Operating Systems</td><td>5</td><td>4</td></tr>
+            <tr><td>CS401</td><td>Machine Learning</td><td>7</td><td>3</td></tr>
+            <tr><td>CS402</td><td>Cloud Computing</td><td>7</td><td>3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="labs" class="wrap">
+      <h2>Laboratories</h2>
+      <ul class="labs">
+        <li><h3>Programming Lab</h3><p>Room 000. 60 workstations for C, C++ and Python practicals.</p></li>
+        <li><h3>Networks Lab</h3><p>Room 000. Routers, switches and packet-analysis tools.</p></li>
+        <li><h3>AI and Data Science Lab</h3><p>Room 000. GPU systems for machine learning projects.</p></li>
+        <li><h3>Cloud Computing Lab</h3><p>Room 000. Hands-on work with AWS services such as S3 and EC2.</p></li>
+      </ul>
+    </section>
+
+    <section id="notices" class="wrap">
+      <h2>Notices</h2>
+      <ul id="notice-list" class="notices"></ul>
+    </section>
+
+    <section id="contact" class="wrap">
+      <h2>Contact</h2>
+      <address>
+        <p><strong>Department of Computer Science and Engineering</strong><br>KIET, Deemed to be University<br>Ghaziabad, Uttar Pradesh, India</p>
+        <p>Email: <a href="mailto:cse@example.edu">cse@example.edu</a><br>Phone: <a href="tel:+910000000000">+91 00000 00000</a><br>Office hours: Monday to Friday, 9:00 am to 5:00 pm</p>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Department of Computer Science and Engineering, KIET, Deemed to be University.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
